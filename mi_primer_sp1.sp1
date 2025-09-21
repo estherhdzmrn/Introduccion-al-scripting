@@ -1,0 +1,3 @@
+# Mi primer script en PowerShell
+# Pon una frase que se refleje en pantalla
+Write-Output "Hola Esther, este es tu primer script en PowerShell"
